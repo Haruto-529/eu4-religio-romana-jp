@@ -1,0 +1,17 @@
+# 元MOD（Steam Workshop: 2986242001 Religio Romana）は再配布防止のため除外
+2986242001/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+.vscode/

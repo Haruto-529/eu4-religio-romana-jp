@@ -1,0 +1,5 @@
+# EU4dll 特殊エスケープ済みファイルは改行変換を行わずバイト列を厳密保持
+dist/religio_romana_jp/localisation/** -text
+
+# 編集用 .yml ローカライズファイルは EU4 標準に合わせて CRLF を維持
+src/localisation/**/*.yml text eol=crlf
